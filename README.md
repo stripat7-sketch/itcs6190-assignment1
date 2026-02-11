@@ -14,3 +14,9 @@ This project runs a PostgreSQL database and Python application in Docker contain
 ```bash
 git clone https://github.com/yourusername/itcs6190-assignment1.git
 cd itcs6190-assignment1
+```
+### 2. Build and Run Everything
+```bash
+make all
+```
+
